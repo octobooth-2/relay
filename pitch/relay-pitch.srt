@@ -1,0 +1,43 @@
+1
+00:00:00,350 --> 00:00:02,650
+Slack. Jira. GitHub. Everything asking for you.
+
+2
+00:00:02,850 --> 00:00:04,850
+Relay puts it all in one place.
+
+3
+00:00:04,950 --> 00:00:07,850
+See what needs you, right now.
+
+4
+00:00:08,700 --> 00:00:11,500
+What’s expected. What you’re waiting on.
+
+5
+00:00:11,800 --> 00:00:14,000
+Make team pressure visible.
+
+6
+00:00:14,100 --> 00:00:16,200
+Every person. The whole team.
+
+7
+00:00:16,500 --> 00:00:19,200
+Hand off only when it truly helps.
+
+8
+00:00:19,300 --> 00:00:21,300
+Or simply drag and drop.
+
+9
+00:00:21,500 --> 00:00:24,200
+Every PR: whose turn is it?
+
+10
+00:00:24,400 --> 00:00:26,400
+Fast. Keyboard-first. Light or dark.
+
+11
+00:00:27,200 --> 00:00:29,800
+Runs in your browser. No install.

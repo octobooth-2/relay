@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Relay · 30-second pitch</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<!--
+  Relay pitch clip: a deterministic 30 s timeline. Every pixel is a pure function of time,
+  window.renderAt(t) with t in [0, 30]. Open this file in a browser to watch it (autoplay, loops);
+  space = pause/play, left/right = seek 1 s, R = restart. Add ?t=12.5 to freeze at a moment.
+  render.js-style harnesses use ?render (scale 1, no autoplay) and call renderAt(t) per frame.
+-->
+<link rel="stylesheet" href="clip.css">
+</head>
+<body>
+<div id="viewport"><div id="stage"></div></div>
+<div id="hud"><div id="bar"><i></i></div><span id="clock">0.0 / 30.0 s</span></div>
+<script src="lib.js"></script>
+<script src="scenes1.js"></script>
+<script src="scenes2.js"></script>
+<script src="scenes3.js"></script>
+<script src="engine.js"></script>
+</body>
+</html>
